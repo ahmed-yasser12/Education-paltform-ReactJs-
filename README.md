@@ -139,6 +139,6 @@ This project is licensed under the MIT License.
 
 Ahmed Yasser Samir
 
-- Frontend Developer
+- MERN stack Developer 
 - React.js & Next.js Developer
 - Open to Freelance Opportunities
