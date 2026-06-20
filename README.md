@@ -103,16 +103,6 @@ The platform is fully responsive and works seamlessly across:
 - Tablet
 - Mobile Devices
 
-## 📸 Screenshots
-
-Add screenshots of:
-
-- Home Page
-- Courses Page
-- Course Details
-- Student Dashboard
-- Authentication Pages
-
 ## 🌐 Live Demo
 
 Visit the live application:
