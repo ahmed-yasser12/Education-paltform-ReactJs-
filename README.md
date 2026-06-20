@@ -58,13 +58,13 @@ src/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/education-platform.git
+git clone https://github.com/ahmed-yasser12/Education-paltform-ReactJs-.git
 ```
 
 ### Navigate to project directory
 
 ```bash
-cd education-platform
+cd Education-paltform-ReactJs-
 ```
 
 ### Install dependencies
@@ -112,6 +112,11 @@ Add screenshots of:
 - Course Details
 - Student Dashboard
 - Authentication Pages
+
+## 🌐 Live Demo
+
+Visit the live application:
+https://ahmed-yasser12.github.io/Education-paltform-ReactJs-/#/
 
 ## 🎯 Future Improvements
 
