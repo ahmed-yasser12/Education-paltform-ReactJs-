@@ -2,7 +2,7 @@
   "name": "educational-platform",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://ahmedhassan222.github.io/Educational_Platform",
+   "homepage": "https://ahmed-yasser12.github.io/Education-paltform-ReactJs-",
   "dependencies": {
     "@fortawesome/fontawesome-free": "^6.6.0",
     "@testing-library/jest-dom": "^5.17.0",
